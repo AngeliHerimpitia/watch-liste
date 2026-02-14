@@ -1,0 +1,1 @@
+Watch List est une petite application web développée en HTML, CSS et JavaScript par Angeli Herimpitia. Elle permet de créer et gérer une liste de films et séries à regarder, avec affichage de la date d’ajout et statut “vu”. Ce projet montre mes compétences en manipulation du DOM, stockage local (localStorage) et interactions utilisateur
